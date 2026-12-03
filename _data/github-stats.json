@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:22:07.625Z",
+  "lastUpdated": "2026-12-03T06:21:40.046Z",
   "user": {
     "login": "michaelcolenso",
     "name": "michael colenso",
@@ -17,7 +17,7 @@
     "total": 196,
     "totalStars": 88,
     "totalForks": 2,
-    "totalSize": 4324857,
+    "totalSize": 4325097,
     "topLanguages": [
       {
         "name": "JavaScript",
@@ -123,33 +123,33 @@
   },
   "recentActivity": [
     {
-      "type": "CreateEvent",
-      "repo": "michaelcolenso/ground-zero",
-      "created": "2026-12-01T07:55:31Z",
-      "action": "Created branch"
+      "type": "PullRequestEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-03T05:03:23Z",
+      "action": "merged pull request"
     },
     {
-      "type": "CreateEvent",
-      "repo": "michaelcolenso/tcplatmap",
-      "created": "2026-12-01T18:56:17Z",
-      "action": "Created branch"
+      "type": "PullRequestEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-03T01:11:22Z",
+      "action": "opened pull request"
     },
     {
-      "type": "PushEvent",
-      "repo": "michaelcolenso/Traffic-camera-feed",
-      "created": "2026-12-01T17:52:29Z",
-      "action": "Pushed undefined commit(s)"
+      "type": "PullRequestEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-03T00:45:08Z",
+      "action": "merged pull request"
     },
     {
-      "type": "PushEvent",
-      "repo": "michaelcolenso/Traffic-camera-feed",
-      "created": "2026-12-01T18:17:06Z",
-      "action": "Pushed undefined commit(s)"
-    },
-    {
-      "type": "PushEvent",
+      "type": "DeleteEvent",
       "repo": "michaelcolenso/blender-models",
-      "created": "2026-12-01T17:25:05Z",
+      "created": "2026-12-01T17:50:52Z",
+      "action": "DeleteEvent"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "michaelcolenso/Traffic-camera-feed",
+      "created": "2026-12-01T17:26:00Z",
       "action": "Pushed undefined commit(s)"
     }
   ]
