@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:44:14.118Z",
+  "lastUpdated": "2026-12-09T03:17:39.206Z",
   "user": {
     "login": "michaelcolenso",
     "name": "michael colenso",
@@ -17,7 +17,7 @@
     "total": 196,
     "totalStars": 88,
     "totalForks": 2,
-    "totalSize": 4325984,
+    "totalSize": 4326197,
     "topLanguages": [
       {
         "name": "JavaScript",
@@ -123,34 +123,34 @@
   },
   "recentActivity": [
     {
+      "type": "PullRequestEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-09T00:41:18Z",
+      "action": "merged pull request"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-07T18:03:13Z",
+      "action": "Pushed undefined commit(s)"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-07T18:02:54Z",
+      "action": "Pushed undefined commit(s)"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "michaelcolenso/buildingseattle",
+      "created": "2026-12-07T21:33:04Z",
+      "action": "Created branch"
+    },
+    {
       "type": "CreateEvent",
       "repo": "michaelcolenso/buildingseattle",
       "created": "2026-12-07T18:50:29Z",
       "action": "Created branch"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "michaelcolenso/buildingseattle",
-      "created": "2026-12-07T18:03:37Z",
-      "action": "Pushed undefined commit(s)"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "michaelcolenso/buildingseattle",
-      "created": "2026-12-07T18:03:29Z",
-      "action": "Pushed undefined commit(s)"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "michaelcolenso/knowledge-product-factory",
-      "created": "2026-12-08T11:52:07Z",
-      "action": "Commented on issue"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "michaelcolenso/knowledge-product-factory",
-      "created": "2026-03-07T05:55:43Z",
-      "action": "closed pull request"
     }
   ]
 }
