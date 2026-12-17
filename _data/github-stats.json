@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-17T12:28:05.445Z",
+  "lastUpdated": "2026-12-17T21:49:26.415Z",
   "user": {
     "login": "michaelcolenso",
     "name": "michael colenso",
     "bio": "enthusiastic participant.",
     "location": "Seattle, WA",
-    "followers": 27,
+    "followers": 26,
     "following": 44,
     "publicRepos": 197,
     "publicGists": 70,
@@ -17,7 +17,7 @@
     "total": 197,
     "totalStars": 88,
     "totalForks": 2,
-    "totalSize": 4329867,
+    "totalSize": 4329868,
     "topLanguages": [
       {
         "name": "JavaScript",
@@ -123,6 +123,12 @@
   },
   "recentActivity": [
     {
+      "type": "PushEvent",
+      "repo": "michaelcolenso/blender-models",
+      "created": "2026-12-16T22:05:49Z",
+      "action": "Pushed undefined commit(s)"
+    },
+    {
       "type": "PullRequestReviewCommentEvent",
       "repo": "michaelcolenso/blender-models",
       "created": "2026-12-16T18:41:55Z",
@@ -145,12 +151,6 @@
       "repo": "michaelcolenso/blender-models",
       "created": "2026-12-16T18:41:56Z",
       "action": "PullRequestReviewCommentEvent"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "michaelcolenso/blender-models",
-      "created": "2026-12-16T22:08:00Z",
-      "action": "Commented on issue"
     }
   ]
 }
